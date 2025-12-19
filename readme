@@ -1,0 +1,30 @@
+README.md
+# Serverless ToDo App
+
+React Native（Expo）とAWSを用いて開発した、サーバーレス構成のTodo管理アプリです。  
+AIツールを活用しながら、設計・実装・動作確認までを一人で行いました。
+
+## Tech Stack
+- React Native (Expo)
+- Node.js
+- AWS API Gateway (HTTP API)
+- AWS Lambda
+- Amazon DynamoDB
+- AWS IAM
+- Amazon CloudWatch Logs
+
+## Architecture
+- Front-end: React Native (Expo)
+- API: Amazon API Gateway
+- Backend: AWS Lambda (Node.js)
+- Database: Amazon DynamoDB
+
+構成図：`serverless_todo_architecture_clean.pdf`
+
+## Features
+- Todo一覧取得（GET）
+- Todo追加（POST）
+
+## Notes
+個人学習・ポートフォリオ目的の開発です。  
+生成AIを活用しつつ、処理内容やAWS構成は理解した上で実装しています。
